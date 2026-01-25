@@ -30,6 +30,6 @@ Data science project analyzing Chennai's four major water reservoirs: Poondi, Ch
 
 ## Contact
 Dhruvkp07 - [LinkedIn](https://www.linkedin.com/in/dhruv-kumar-463b27290/) | [Email](kdk751666@gmail.com)
-
+Thnaks!
 ---
 *This analysis provides actionable insights into Chennai's water storage dynamics for improved resource management.*
