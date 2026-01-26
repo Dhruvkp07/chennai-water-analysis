@@ -1,8 +1,7 @@
 # Chennai Water Reservoir Analysis
 
 ## Project Overview
-Data science project analyzing Chennai's four major water reservoirs: Poondi, Cholavaram, Redhills, and Chembarambakkam using Python. Explores historical water levels, seasonal patterns, and monsoon impacts for water management insights.
-
+Data science project analyzing Chennai's four major water reservoirs: Poondi, Cholavaram, Redhills, and Chembarambakkam using Python. Explores historical water levels, seasonal patterns, and monsoon impacts for water management insights
 ## Key Features
 • Data preprocessing with date conversion and feature engineering  
 • Added calculated fields: 'Total', 'Year', 'Month' for comprehensive analysis  
