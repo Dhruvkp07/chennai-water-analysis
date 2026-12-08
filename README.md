@@ -11,7 +11,7 @@ Data science project analyzing Chennai's four major water reservoirs: Poondi, Ch
 
 ## Technical Stack
 • **Language:** Python  
-• **Platform:** Google Colab  
+• **Platform:** Jupyter Notebook or Google Colab\
 • **Libraries:** Pandas, NumPy, Matplotlib, Seaborn  
 • **Analysis Type:** Time series, statistical analysis  
 
@@ -20,12 +20,20 @@ Data science project analyzing Chennai's four major water reservoirs: Poondi, Ch
 • Seasonal variation patterns linked to monsoon cycles  
 • Monthly trends supporting water management planning  
 
-## Files
-• `notebooks/chennai_water_analysis.ipynb` - Complete analysis  
-• `README.md` - Project documentation  
+## Run the notebook
 
-## View Live Analysis
-[Open in Google Colab](https://colab.research.google.com/drive/1Zcik5PV_NO9FiO6EqbcNKnoItbg3i0tc?usp=sharing)
+Clone the repository and launch Jupyter from its root directory:
+
+```sh
+git clone https://github.com/Dhruvkp07/chennai-water-analysis.git
+cd chennai-water-analysis
+python -m pip install notebook numpy pandas matplotlib seaborn
+python -m notebook Project_1.ipynb
+```
+
+Select **Run All** to load the bundled `chennai_reservoir_levels.csv` and generate the charts.
+
+For Colab, [open the notebook from this repository](https://colab.research.google.com/github/Dhruvkp07/chennai-water-analysis/blob/main/Project_1.ipynb), upload the bundled CSV to the session's Files pane in `/content`, then select **Runtime → Run all**.
 
 ## Contact
 Dhruvkp07 - [LinkedIn](https://www.linkedin.com/in/dhruv-kumar-463b27290/) | [Email](kdk751666@gmail.com)
